@@ -98,23 +98,22 @@ Setting up the web server is easier than the database setup and the process is c
     ![SMTP configuration screenshot] (http://i288.photobucket.com/albums/ll161/greatreadingadventure/email_zps1qbqmq9b.png)
 
 6. Now, open a browser and go to:
-http://<your_domain>/ControlRoom/Setup.aspx
-In our example we’d go to http://summer.mylibrary.org/ControlRoom/Setup.aspx
+http://your_domain/ControlRoom/Setup.aspx
+
+In our example, we’d go to http://summer.mylibrary.org/ControlRoom/Setup.aspx
+
 Fill out the form with the IP of your data-base server and the name of your data-base. The SA Username and pass are for the dbo user. Use the runtime user and pass in the Runtime Username fields. If you’re attaching a mailserver to this webapp, put in the IP number for that and click Install.
 
     ![Database setup screenshot] (http://i288.photobucket.com/albums/ll161/greatreadingadventure/WS5_zpsftbvi3rd.png)
 
-7. Now let’s get things finalized. Go to:
+## Now let’s get things finalized. 
 
-http://your_domain/ControlRoom
+Go to: http://your_domain/ControlRoom
+<br>In our example we’d go to: http://summer.mylibrary.org/ControlRoom
 
-In our example we’d go to:
-http://summer.mylibrary.org/ControlRoom
-
-**Log in with:**
-
-User Name: _sysadmin_
-Password: _changeme05!_
+<br>**Log in with:**
+<br>User Name: _sysadmin_
+<br>Password: _changeme05!_
 
 ![Control Room screenshot](http://i288.photobucket.com/albums/ll161/greatreadingadventure/WS6_zpsivgpq3wu.png)
 
