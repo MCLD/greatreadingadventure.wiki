@@ -1,5 +1,3 @@
-# Release Engineering
-
 ## Code changes for a new version
 
 In order to ensure the new version is reflected throughout the code, the following files must be
