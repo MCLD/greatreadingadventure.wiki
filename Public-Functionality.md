@@ -1,4 +1,4 @@
-# Public Functionality
+# Customer Experience
 
 * Customizations
     * Titles, taglines
