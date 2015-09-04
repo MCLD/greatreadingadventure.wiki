@@ -1,5 +1,13 @@
-[System Requirements](https://github.com/MCLD/greatreadingadventure/wiki/System-Requirements)
+Documentation for end users:
 
-[Installation](https://github.com/MCLD/greatreadingadventure/wiki/Installation)
+* [Public Functionality](Public-Functionality) of the Great Reading Adventure
+* [System Requirements](System-Requirements)
+* [Installation](Installation)
+* [Troubleshooting Problems](http://forum.greatreadingadventure.com/c/help)
+* [How-to Guides](http://forum.greatreadingadventure.com/c/howto)
 
-The Great Reading Adventure Wiki can be found on our [SourceForge page](http://sourceforge.net/p/thegreatreadingadventure/wiki/Home/).
+Documentation for software developers and Web designers:
+
+* [Development](Development)
+* [Test Plan](Test-Plan)
+* [Release Engineering](Release-Engineering)
