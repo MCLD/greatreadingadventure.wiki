@@ -1,8 +1,8 @@
-**System Requirements**
+## System Requirements
 
 Microsoft Windows Server 2008 R2 or later
 
-IIS Web Server 7 or later
+### IIS Web Server 7 or later
 
 * Running on an application pool configured in Classic managed pipeline mode, with .NET Framework
 v4.0.x.
@@ -11,7 +11,7 @@ sites can be configured many different ways, including customizing the user id o
 Whatever that user is, id different than IIS_IUSRS will need Modify permission to the root
 folder physical path).
 
-SQL Server 2008 or later
+### SQL Server 2008 or later
 
 * The database can run on the same or a different physical or virtual machine as long as network
 connectivity can be established between the two machines.
@@ -23,7 +23,7 @@ Server authentication login, with read/write security privileges to the applicat
 user will be used to access the database at runtime.
 * NOTE: At this point, SQL Server Express, SQLite, and MySQL will not work (but it would be great if you could modify the install scripts to make them work).  
 
-Mail server
+### Mail server
 
 * Configured to send out email on behalf of the web application. This can be the local SMTP service
 on the webserver, or a remote relay server. Regardless, make note of the server name/
