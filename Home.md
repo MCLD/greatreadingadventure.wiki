@@ -11,3 +11,4 @@ Documentation for software developers and Web designers:
 * [Development](Development)
 * [Test Plan](Test-Plan)
 * [Release Engineering](Release-Engineering)
+* [Manual](Manual) - information on editing the [online manual](http://manual.greatreadingadventure.com/)
