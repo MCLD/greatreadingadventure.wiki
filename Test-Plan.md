@@ -19,6 +19,7 @@
 	- Add the game board to the Program (Description and Game tab, then Game)
 	- Go to Game Levels and add Points to Complete
 	- Add X and Y values (each value can just be 1) for Normal and Bonus Play Modes
+        - Go to Programs -> Program List -> Kids, and "Description & Game." Choose the board game you just added from the "Game" drop-down menu.
 8.	Create a book list
 9.	Run Public Side test below
 10.	Back in the Control Room Side, create a tenant
