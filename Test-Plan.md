@@ -1,14 +1,14 @@
 ## Control Room Side
 
-1.	Create a badge
-2.	Create an avatar
-3.	Create an event
-	-	Make sure event is today for successful test of code entry
-4.	Create a mini-game 
-	-	Choose “Online Book”
-	-	Add a cover image (on right)
-	-	Click Slides/Pages Setup, skip to next page, add an image for the next page
-5.	Create a test
+1. Create a badge
+2. Create an avatar
+3. Create an event
+  - Make sure event is today for successful test of code entry
+4. Create a mini-game 
+  - Choose “Online Book”
+  - Add a cover image (on right)
+  - Click Slides/Pages Setup, skip to next page, add an image for the next page
+5. Create a test
 6.	Create a board game
 	- Add the game board to the Program (Description and Game tab, then Game)
 	- Go to Game Levels and add Points to Complete
