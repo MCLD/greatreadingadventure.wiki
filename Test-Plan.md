@@ -27,7 +27,7 @@
 12.	Repeat previous test steps in the tenant admin, then run Public Side test in a new private window (to see tenant option)
 
 ## Public Side
-1.	Create an account as a child
+1.	Create an account as a child (be sure to include an email address)
 2.	Log minutes
 3.	Log secret code
 4.	Complete booklist
