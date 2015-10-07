@@ -8,26 +8,30 @@ The manual is formatted in [reStructuredText](http://docutils.sourceforge.net/rs
 
 ### Contributing
 
-Anyone is welcome to contribute to the manual.
+Anyone is welcome to contribute to the manual!
 
-#### If you have commit access to the repository
+#### Style
 
-The easiest method is to edit the documentation files directly in your Web browser. When you select a file in the `docs/` directory of the project you'll see a pencil icon in the top right corner of the frame. Selecting that pencil will allow you to edit the file directly (with a preview window for Markdown to review your changes). Once your changes are committed, Read The Docs will rebuild the [hosted manual](http://manual.greatreadingadventure.com/).
+1. Please ensure filenames are all lowercase and only contain letters and dash characters (-).
+2. The [Sphinx Style Guide](http://documentation-style-guide-sphinx.readthedocs.org/en/latest/style-guide.html) provides in-depth style information for using restructured text.
+3. Please ensure images are in a folder named `_static` for the section of the manual that they apply.
 
-#### If you do not have commit access to the repository
+#### Forking and contributing
 
-You'll need to follow these steps:
-
-1. [Fork the repository](https://help.github.com/articles/fork-a-repo/) by clicking the fork button in the top right corner of the screen. This will create a copy of the Great Reading Adventure repository in your personal list of repositories.
-
-2. Edit the files in your copy of the repository. You can use the pencil icon to edit the files in your fork.
-
-3. Once you are satisfied with your changes, [send a pull request](https://help.github.com/articles/creating-a-pull-request/) which tells us that you'd like your changes incorporated back into the main Great Reading Adventure repository.
+The best approach to editing the manual is to follow the [Forking Projects](https://guides.github.com/activities/forking/) guidance provided by GitHub using [GitHub Desktop](https://desktop.github.com/) on your computer to manage the project files. By making your own fork of the project you are free to edit the documentation and then submit a pull request when you are ready for your edits to make it back into the main project.
 
 #### Editing the files on your computer
 
-The best approach to editing files locally is to install [GitHub Desktop](https://desktop.github.com/) and  [clone the repository](https://help.github.com/desktop/guides/contributing/cloning-a-repository-from-github-desktop/) (or a fork if you do not have commit privileges) to a local location on your computer.
+Once you have your local copy, you can edit the files using the editing tool of your choice. The main index (`index.rst`) is formatted in reStructuredText. For simplicity, other files in the repository can be formatted in CommonMark/Markdown.
 
-In your local copy, you can edit the files using the editing tool of your choice. The main index (index.rst) is formatted in reStructuredText. For simplicity, other files in the repository can be formatted in CommonMark/Markdown.
+#### Pushing updates back to the project
 
-Once your edits are complete, you can [commit your changes and sync them back to GitHub](https://help.github.com/desktop/guides/contributing/committing-and-reviewing-changes-to-your-project/). If you are working in a fork, you can then [send a pull request](https://help.github.com/desktop/guides/contributing/sending-a-pull-request/).
+Once your edits are complete,
+
+1. [Commit your changes and sync them back to GitHub](https://help.github.com/desktop/guides/contributing/committing-and-reviewing-changes-to-your-project/)
+2. [Send a pull request](https://help.github.com/desktop/guides/contributing/sending-a-pull-request/) to incorporate your changes in the main project.
+3. You can [delete your fork](https://help.github.com/articles/deleting-a-repository/) if you do not intend to use it again or [keep it updated](http://stackoverflow.com/questions/20984802/how-can-i-keep-my-fork-in-sync-without-adding-a-separate-remote/21131381#21131381) if you wish to continue submitting changes.
+
+### Building
+
+If you wish to build the manual locally (to generate HTML or PDF yourself), you must install Python and Sphinx on your computer. This is largely unnecessary since manual updates are reflected in the [online manual](http://manual.greatreadingadventure.com) automatically when they are pulled into the project. If you still wish to build the manual locally, the process is similar to that outlined in the "Building the Docs" section of [this page](https://github.com/aspnet/Docs/blob/master/CONTRIBUTING.md)
