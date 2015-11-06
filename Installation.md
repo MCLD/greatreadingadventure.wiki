@@ -104,7 +104,9 @@ In our example, we’d go to http://summer.mylibrary.org/ControlRoom/Setup.aspx
 
 Fill out the form with the IP of your data-base server and the name of your data-base. The SA Username and pass are for the dbo user. Use the runtime user and pass in the Runtime Username fields. If you’re attaching a mailserver to this webapp, put in the IP number for that and click Install.
 
-    ![Database setup screenshot] (http://i288.photobucket.com/albums/ll161/greatreadingadventure/WS5_zpsftbvi3rd.png)
+
+   ![Database setup screenshot] (http://i288.photobucket.com/albums/ll161/greatreadingadventure/WS5_zpsftbvi3rd.png)
+
 
 ## Now let’s get things finalized. 
 
