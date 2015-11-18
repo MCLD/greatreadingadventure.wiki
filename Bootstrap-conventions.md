@@ -1,0 +1,24 @@
+## Alerts and glyphicons
+
+General guidelines:
+
+* Bad user entry results in an `alert-danger` with `glyphicon-remove`.
+* System unable to find something or valid input that just "didn't work" is in an `alert-warning` with a `glyphicon-exclamation-sign`.
+* Informational messages are in an `alert-info` with a `glyphicon-info-sign`.
+
+For info on sending an alert message to the user via code, please review the [[ASP.NET guidelines]].
+
+| Glyphicon      | Use
+| -------------- |
+|barcode         |code redeemed (in alert-success)
+|certificate     |completed challenge, badge awarded
+|check           |challenge progress saved
+|exclamation-sign|validation summary in an alert-danger, code invalid, already redeemed, attempt to submit too much reading, items not found (in alert-warning)
+|info-sign       |info message in an alert-info
+|list            |return to a list (mail messages)
+|ok              |password has been reset
+|pencil          |write a mail
+|remove          |bad entry in form field (with has-feedback), delete mail, invalid form entry (in alert-danger)
+|send            |send an entered mail message
+|star            |completed challenge
+|thumbs-up       |reading activity logged, registered successfully
