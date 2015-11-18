@@ -1,3 +1,9 @@
+## Page/control philosophy
+
+Originally the code was deployed as pages and controls without any clear demarcation. During UX improvements, we've tried to set out an architecture of ASPX pages having a single top-level Bootstrap layout (the core of which is defined in `~/Layout/SRP.Master`) which ASCX user controls are placed into. Each ASCX user control provides its own Bootstrap layout. This should make it easy to move controls around on pages.
+
+`Dashboard.aspx` provides an example of a three-column Bootstrap grid page that contains multiple ASCX controls.
+
 ## Sending messages
 
 These "messages" are picked up in the master page (`~/Layout/SRP.Master`) and handled there.
