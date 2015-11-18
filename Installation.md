@@ -1,17 +1,12 @@
 ### Initial Set Up and Planning
 
+**Note: more detailed [installation instructions](http://manual.greatreadingadventure.com/en/latest/installation/getting-started.html) are provided in the [Great Reading Adventure manual](http://manual.greatreadingadventure.com/), however they are lacking screenshots.**
+
 The Great Reading Adventure is a web application running on Microsoft’s Active Server Pages and .NET frameworks.It uses the SQL Server database software for user and program management along with the IIS Web Server for production and access. For the purposes of this document, it will be assumed that your database server and web server are separate with different IPs. However this is not a necessity and you can run the system in a single server environment. You will need to modify your settings as needed for a single server setup.
 
 To illustrate the installation of the Great Reading Adventure, this document will demonstrate the setup of a training environment for your staff. We recommend setting up two versions of the software, one for training and the other for production. For security, make sure you set each with their own passwords and users in the database server. The training version will allow you to teach others how the software works without the possibility of altering live data.
 
 We’ll cover both sides of the installation beginning with the database side. The web side of the program cannot be installed without pre-existing database linkage, so it’s recommended that the database be set up first.
-
-***
-### Special Instructions for Installation to Atypical Environments
-
-For deployment to some cloud platforms, there are slight differences in the installation procedure. The following are guides for installing to those platforms:
-
-SQL Lite
 
 ***
 
