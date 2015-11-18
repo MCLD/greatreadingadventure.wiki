@@ -10,6 +10,10 @@ If you have any trouble getting the package to build, please submit an [issue](h
 
 Once the solution has built, you can run the SRP project in order to get the initial setup screen in a browser. If you select *Install* without changing any of the database or mail server settings on the initial setup screen, the software should deploy to a LocalDB named `SRP` under the `(localdb)\ProjectsV12` instance (you can see this by selecting *SQL Server Object Explorer* from the *View* menu.
 
+## Design
+
+See the [[Design]] wiki page.
+
 ## Test
 
 Please review the current [Test Plan](Test-Plan).
