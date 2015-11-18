@@ -9,7 +9,7 @@ General guidelines:
 For info on sending an alert message to the user via code, please review the [[ASP.NET guidelines]].
 
 | Glyphicon      | Use
-| -------------- |
+| -------------- | ---
 |barcode         |code redeemed (in alert-success)
 |certificate     |completed challenge, badge awarded
 |check           |challenge progress saved
