@@ -1,5 +1,3 @@
-## Design
-
 ### Back-end software
 
 * [ASP.NET Web Forms](http://www.asp.net/web-forms) backed by [C#](https://msdn.microsoft.com/en-us/vstudio/hh341490.aspx) [code-behind](https://support.microsoft.com/en-us/kb/303247)
