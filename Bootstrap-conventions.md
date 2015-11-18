@@ -6,7 +6,7 @@ General guidelines:
 * System unable to find something or valid input that just "didn't work" is in an `alert-warning` with a `glyphicon-exclamation-sign`.
 * Informational messages are in an `alert-info` with a `glyphicon-info-sign`.
 
-For info on sending an alert message to the user via code, please review the [[ASP.NET guidelines]].
+For info on sending an alert message to the user via code, please review the [[ASP.NET conventions]].
 
 | Glyphicon      | Use
 | -------------- | ---
