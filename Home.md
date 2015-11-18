@@ -9,6 +9,7 @@ Documentation for end users:
 Documentation for software developers and Web designers:
 
 * [Development](Development)
+* [Design](Design)
 * [Test Plan](Test-Plan)
 * [Release Engineering](Release-Engineering)
 * [Manual](Manual) - information on editing the [online manual](http://manual.greatreadingadventure.com/)
