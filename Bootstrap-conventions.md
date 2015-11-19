@@ -15,10 +15,13 @@ For info on sending an alert message to the user via code, please review the [[A
 |check           |challenge progress saved
 |exclamation-sign|validation summary (in `alert-danger`), code invalid, already redeemed, attempt to submit too much reading, items not found (in `alert-warning`)
 |info-sign       |info message in an `alert-info`
-|list            |return to a list (mail messages)
+|lock            |change password
 |ok              |password has been reset
 |pencil          |write a mail
+|plus-sign       |add family member
 |remove          |bad entry in form field (with `has-feedbac`k), delete mail, invalid form entry (in `alert-danger`)
+|save            |save changes
 |send            |send an entered mail message
 |star            |completed challenge
 |thumbs-up       |reading activity logged, registered successfully
+|th-list         |return to a list (mail messages, family members)
