@@ -35,10 +35,11 @@ If possible, perform as many tests as possible on computers, tablets, and phones
   5. Log in both through the login pop-up and the login page (right-click on login in the top right and "Open in new Tab" to get to the login page).
 3. Account management
   1. Change settings on account management page, leave out required fields, enter invalid data
-  2. Forgotten password process (ensure email is working first!)
-  3. Change password process
-  4. Change password for a family member
-  5. "Login as" a family member
+  2. Forgotten password process for a user with a configured email address (ensure email is working first!)
+  3. Forgotten password process for a user with no email address configured
+  4. Change password process
+  5. Change password for a family member
+  6. "Login as" a family member
 4. Log reading
   1. Log reading in each program
   2. As a parent, log minutes for children in each program
