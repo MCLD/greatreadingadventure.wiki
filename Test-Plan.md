@@ -22,6 +22,8 @@
 
 ## Patron interface/program participation
 
+If possible, perform as many tests as possible on computers, tablets, and phones.
+
 1. Public access
   1. View badge and event pop-ups without logging in
   2. View badge and event pages without logging in (right-click on the badge or event and select "Open in New Tab" to see the page).
