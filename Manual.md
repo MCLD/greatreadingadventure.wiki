@@ -1,5 +1,3 @@
-## Manual
-
 ### Introduction
 
 The source for the Great Reading Adventure manual is located in the [`docs/`](https://github.com/MCLD/greatreadingadventure/tree/master/docs) directory of the repository.
