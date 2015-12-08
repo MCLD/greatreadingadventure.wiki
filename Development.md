@@ -8,7 +8,7 @@ If you have any trouble getting the package to build, please submit an [issue](h
 
 ## Running locally
 
-Once the solution has built, you can run the SRP project in order to get the initial setup screen in a browser. If you select *Install* without changing any of the database or mail server settings on the initial setup screen, the software should deploy to a LocalDB named `SRP` under the `(localdb)\ProjectsV12` instance (you can see this by selecting *SQL Server Object Explorer* from the *View* menu.
+Once the solution has built, you can run the SRP project in order to get the initial setup screen in a browser. If you don't change the default database settings during configuration (you may need to enter text for the database user names and logins so that you can complete the configuration but they won't be saved or used in a LocalDB configuration), the software should deploy to a LocalDB named `SRP` under the `(localdb)\ProjectsV12` instance (you can see this by selecting *SQL Server Object Explorer* from the *View* menu.
 
 ## Design
 
