@@ -8,20 +8,20 @@ If you have any trouble getting the package to build, please submit an [issue](h
 
 ### Running locally
 
-Once the solution has built, you can run the SRP project in order to get the initial setup screen in a browser. If you don't change the default database settings during configuration (you may need to enter text for the database user names and logins so that you can complete the configuration but they won't be saved or used in a LocalDB configuration), the software should deploy to a LocalDB named `SRP` under the `(localdb)\ProjectsV12` instance (you can see this by selecting *SQL Server Object Explorer* from the *View* menu.
+Once the solution has built, you can run the SRP project in order to go through the initial configuration in a browser. If  the default database settings are left during configuration (you may need to enter text for the database user names and logins so that you can complete the configuration but they won't be saved or used in a LocalDB configuration), the software should deploy to a LocalDB named `SRP` under the `(localdb)\ProjectsV12` instance (you can see this by selecting *SQL Server Object Explorer* from the *View* menu in Visual Studio.
 
 ### Design/Architecture
 
-For software design and architectural hints, see the [[Design]] wiki page.
+For software design and architectural hints, see the [[design]] wiki page.
 
 ## Manual
 
-See the [[Manual]] wiki page for details on contributing to the manual.
+See the [[manual]] wiki page for details on contributing to the manual.
 
 ## Test
 
-Please review the current [Test Plan](Test-Plan).
+Please review the current [[test plan]].
 
 ## Release
 
-In order to prepare a release, please review the [Release Engineering](Release-Engineering) Wiki article.
+In order to prepare a release, please review the [[release engineering]] Wiki article.
