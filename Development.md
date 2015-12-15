@@ -14,6 +14,10 @@ Once the solution has built, you can run the SRP project in order to get the ini
 
 For software design and architectural hints, see the [[Design]] wiki page.
 
+## Manual
+
+See the [[Manual]] wiki page for details on contributing to the manual.
+
 ## Test
 
 Please review the current [Test Plan](Test-Plan).
