@@ -11,12 +11,13 @@ Legacy code is gradually being refactored into a more logical project layout wit
 | Project            | Value
 | ------------------ | -------
 | GRA.Communications | Handle communications external to the GRA, currently only email.
+| GRA.Database       | [Database project](https://msdn.microsoft.com/library/xee70aty(v=vs.100).aspx) containing the database schema
 | GRA.Logic          | Logic reused throughout the GRA.
-| GRA.Tools          | 
-| SQLHelper          | 
-| SRP                | Contains the actual Web site.
-| SRPUtilities       | 
+| GRA.Tools          | Helpers and tools - coding shortcuts and non-subject-matter logic (e.g. logging wrappers, password hashing)
+| SQLHelper          | The retired [Microsoft Data Access Application Block for .NET](https://msdn.microsoft.com/en-us/library/ff649538.aspx) which is currently the way the DAL queries the database
+| SRP                | The actual Web site
 | SRP_DAL            | [Data access layer](https://en.wikipedia.org/wiki/Data_access_layer) for providing database access and logic to code.
+| SRPUtilities       | Legacy code utilities and tools, probably eventually refactored into `GRA.Logic` or `GRA.Tools`
 
 ## Conventions
 
