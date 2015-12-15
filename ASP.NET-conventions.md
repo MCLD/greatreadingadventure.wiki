@@ -58,6 +58,8 @@ To send a regular text message to the patron use `GRA.SRP.SessionTools.AlertPatr
 | patronMessageLevel | The message level, use the `GRA.Tools.PatronMessageLevels` static class. Optional, defaults to success.
 | glyphicon          | The name of the [Glyphicon](http://getbootstrap.com/components/#glyphicons) to show in the alert - just the name after the `glyphicon-` will do, for example `"asterisk"` or `"plus"`. Optional.
 
+For message level and glyphicon guidance, review the [[Bootstrap conventions]].
+
 ### Earned badge pop-up
 
 To send a message about earned badges, use `GRA.SRP.SessionTools.EarnedBadges` by passing it the result of the badge earning trigger (the result from `GRA.SRP.Controls.AwardPoints` which is a string of pipe-separated badge IDs).
