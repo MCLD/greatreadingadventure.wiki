@@ -18,24 +18,6 @@ Legacy code is gradually being refactored into a more logical project layout wit
 | SRPUtilities       | 
 | SRP_DAL            | [Data access layer](https://en.wikipedia.org/wiki/Data_access_layer) for providing database access and logic to code.
 
-## Sending messages to a patron
-
-To send a text message to the user, the `GRA.SRP.SessionTools` helper can be used. The constructor takes the current `Session` and pushes variables there which are then picked up in the master page (`~/Layout/SRP.Master`) to be shown to the patron. The master page also handles removing the Session variables used to pass the message (also using `GRA.SRP.SessionTools`).
-
-### Text message
-
-To send a regular text message to the patron use `GRA.SRP.SessionTools.AlertPatron`:
-
-| Parameter          | Value
-| ------------------ | -------
-| message            | Text to show the user in a [Bootstrap alert](http://getbootstrap.com/components/#alerts) at the top of the page
-| patronMessageLevel | The message level, use the `GRA.Tools.PatronMessageLevels` static class. Optional, defaults to success.
-| glyphicon          | The name of the [Glyphicon](http://getbootstrap.com/components/#glyphicons) to show in the alert - just the name after the `glyphicon-` will do, for example `"asterisk"` or `"plus"`. Optional.
-
-### Earned badge pop-up
-
-To send a message about earned badges, use `GRA.SRP.SessionTools.EarnedBadges` by passing it the result of the badge earning trigger (the result from `GRA.SRP.Controls.AwardPoints` which is a string of pipe-separated badge IDs).
-
 ## Conventions
 
 ### Code
@@ -59,3 +41,21 @@ User preferences belong somewhere that they can be changed inside the applicatio
 - External API access information (`ILSProxyEndpoint`, `IsbnLinkTemplate`)
 
 `Web.config` settings (especially `appSettings`) should be documented in the [appropriate section of the manual](manual.greatreadingadventure.com/en/latest/technical/configuration-details/).
+
+## Sending messages to a patron
+
+To send a text message to the user, the `GRA.SRP.SessionTools` helper can be used. The constructor takes the current `Session` and pushes variables there which are then picked up in the master page (`~/Layout/SRP.Master`) to be shown to the patron. The master page also handles removing the Session variables used to pass the message (also using `GRA.SRP.SessionTools`).
+
+### Text message
+
+To send a regular text message to the patron use `GRA.SRP.SessionTools.AlertPatron`:
+
+| Parameter          | Value
+| ------------------ | -------
+| message            | Text to show the user in a [Bootstrap alert](http://getbootstrap.com/components/#alerts) at the top of the page
+| patronMessageLevel | The message level, use the `GRA.Tools.PatronMessageLevels` static class. Optional, defaults to success.
+| glyphicon          | The name of the [Glyphicon](http://getbootstrap.com/components/#glyphicons) to show in the alert - just the name after the `glyphicon-` will do, for example `"asterisk"` or `"plus"`. Optional.
+
+### Earned badge pop-up
+
+To send a message about earned badges, use `GRA.SRP.SessionTools.EarnedBadges` by passing it the result of the badge earning trigger (the result from `GRA.SRP.Controls.AwardPoints` which is a string of pipe-separated badge IDs).
