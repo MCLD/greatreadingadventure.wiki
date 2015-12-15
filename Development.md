@@ -6,13 +6,13 @@ By default, GRA is configured to use LocalDB as a database for development and t
 
 If you have any trouble getting the package to build, please submit an [issue](https://github.com/MCLD/greatreadingadventure/issues/new) with details.
 
-## Running locally
+### Running locally
 
 Once the solution has built, you can run the SRP project in order to get the initial setup screen in a browser. If you don't change the default database settings during configuration (you may need to enter text for the database user names and logins so that you can complete the configuration but they won't be saved or used in a LocalDB configuration), the software should deploy to a LocalDB named `SRP` under the `(localdb)\ProjectsV12` instance (you can see this by selecting *SQL Server Object Explorer* from the *View* menu.
 
-## Design
+### Design/Architecture
 
-See the [[Design]] wiki page.
+For software design and architectural hints, see the [[Design]] wiki page.
 
 ## Test
 
