@@ -4,7 +4,7 @@ Originally the code was deployed as pages and controls without any clear demarca
 
 `Dashboard.aspx` provides an example of a three-column Bootstrap grid page that contains multiple `.ascx` controls.
 
-## Projects
+## Visual Studio Projects/Namespaces
 
 Legacy code is gradually being refactored into a more logical project layout with more appropriate namespacing.
 
