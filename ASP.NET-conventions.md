@@ -1,23 +1,61 @@
 ## Page/control philosophy
 
-Originally the code was deployed as pages and controls without any clear demarcation. During UX improvements, we've tried to set out an architecture of ASPX pages having a single top-level Bootstrap layout (the core of which is defined in `~/Layout/SRP.Master`) which ASCX user controls are placed into. Each ASCX user control provides its own Bootstrap layout. This should make it easy to move controls around on pages.
+Originally the code was deployed as pages and controls without any clear demarcation. During UX improvements, we've tried to set out an architecture of `.aspx` pages having a single top-level Bootstrap layout (the core of which is defined in `~/Layout/SRP.Master`) which `.ascx` user controls are placed into. Each `.ascx` user control provides its own Bootstrap layout. This should make it easy to move controls around on pages.
 
-`Dashboard.aspx` provides an example of a three-column Bootstrap grid page that contains multiple ASCX controls.
+`Dashboard.aspx` provides an example of a three-column Bootstrap grid page that contains multiple `.ascx` controls.
 
-## Sending messages
+## Projects
 
-These "messages" are picked up in the master page (`~/Layout/SRP.Master`) and handled there.
+Legacy code is gradually being refactored into a more logical project layout with more appropriate namespacing.
+
+| Project            | Value
+| ------------------ | -------
+| GRA.Communications | Handle communications external to the GRA, currently only email.
+| GRA.Logic          | Logic reused throughout the GRA.
+| GRA.Tools          | 
+| SQLHelper          | 
+| SRP                | Contains the actual Web site.
+| SRPUtilities       | 
+| SRP_DAL            | [Data access layer](https://en.wikipedia.org/wiki/Data_access_layer) for providing database access and logic to code.
+
+## Sending messages to a patron
+
+To send a text message to the user, the `GRA.SRP.SessionTools` helper can be used. The constructor takes the current `Session` and pushes variables there which are then picked up in the master page (`~/Layout/SRP.Master`) to be shown to the patron. The master page also handles removing the Session variables used to pass the message (also using `GRA.SRP.SessionTools`).
 
 ### Text message
 
-To send a text message to the user, the following Session variables can be used:
+To send a regular text message to the patron use `GRA.SRP.SessionTools.AlertPatron`:
 
-| Session variable                              | Value
-| --------------------------------------------- | -------
-| `Session[SessionKey.PatronMessage]`           | Text to show the user in a [Bootstrap alert](http://getbootstrap.com/components/#alerts) at the top of the page
-| `Session[SessionKey.PatronMessageLevel]`      | The message level, use the `GRA.Tools.PatronMessageLevels` static class. Optional, defaults to success.
-| `Session[SessionKey.PatronMessageGlyphicon]`  | The name of the [Glyphicon](http://getbootstrap.com/components/#glyphicons) to show in the alert - just the name after the `glyphicon-` will do, for example `"asterisk"` or `"plus"`. Optional.
+| Parameter          | Value
+| ------------------ | -------
+| message            | Text to show the user in a [Bootstrap alert](http://getbootstrap.com/components/#alerts) at the top of the page
+| patronMessageLevel | The message level, use the `GRA.Tools.PatronMessageLevels` static class. Optional, defaults to success.
+| glyphicon          | The name of the [Glyphicon](http://getbootstrap.com/components/#glyphicons) to show in the alert - just the name after the `glyphicon-` will do, for example `"asterisk"` or `"plus"`. Optional.
 
 ### Earned badge pop-up
 
-To send a message about earned badges, set `Session[SessionKey.EarnedBadges]` to the result of the badge earning (the result from `GRA.SRP.Controls.AwardPoints` which is a string of pipe-separated badge IDs).
+To send a message about earned badges, use `GRA.SRP.SessionTools.EarnedBadges` by passing it the result of the badge earning trigger (the result from `GRA.SRP.Controls.AwardPoints` which is a string of pipe-separated badge IDs).
+
+## Conventions
+
+### Code
+These are made as a best-effort approach. Much of the legacy code does not follow these conventions.
+
+- Try to follow the [HTML](http://codeguide.co/#html) and [CSS](http://codeguide.co/#css) code guides.
+- Wrap lines at 100 characters whenever possible.
+- Follow [.NET Framework Guidelines and Best Practices](https://msdn.microsoft.com/library/ms184412%28v=vs.100%29.aspx?f=255&MSPPError=-2147217396) as much as possible.
+
+### Avoid magic numbers
+
+Magic numbers should typically be placed in clearly-named constants. As an example, keys used to store values in system dictionaries: `Session` keys should use constants in ``, `ViewState` keys should use local constant strings.
+
+### `Web.config` is for system settings
+
+User preferences belong somewhere that they can be changed inside the application. Appropriate values for the `Web.config` include:
+
+- External system access information (`connectionStrings`, `mailSettings`)
+- System default values (`DefaultEmailTemplate`, `DefaultEmailFrom`)
+- Logging configuration (NLog, ELMAH)
+- External API access information (`ILSProxyEndpoint`, `IsbnLinkTemplate`)
+
+`Web.config` settings (especially `appSettings`) should be documented in the [appropriate section of the manual](manual.greatreadingadventure.com/en/latest/technical/configuration-details/).
