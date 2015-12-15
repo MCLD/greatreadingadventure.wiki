@@ -25,11 +25,12 @@ These are made as a best-effort approach. Much of the legacy code does not follo
 
 - Try to follow the [HTML](http://codeguide.co/#html) and [CSS](http://codeguide.co/#css) code guides.
 - Wrap lines at 100 characters whenever possible.
+- `IDisposable` calls wrapped in `using()`.
 - Follow [.NET Framework Guidelines and Best Practices](https://msdn.microsoft.com/library/ms184412%28v=vs.100%29.aspx?f=255&MSPPError=-2147217396) as much as possible.
 
 ### Avoid magic numbers
 
-Magic numbers should typically be placed in clearly-named constants. As an example, keys used to store values in system dictionaries: `Session` keys should use constants in ``, `ViewState` keys should use local constant strings.
+Magic numbers should typically be placed in clearly-named constants. As an example, keys used to store values in system dictionaries: `Session` keys should use constants in `GRA.Tools.SessionKey`, `ViewState` keys should use local constant strings.
 
 ### `Web.config` is for system settings
 
