@@ -1,4 +1,4 @@
-**Note this design information reflects [code under development](https://github.com/haraldnagel/greatreadingadventure) which has not been merged into this tree yet.**
+**Note this design information reflects [code under development in the v2.3 pull request](/MCLD/greatreadingadventure/pull/27) which has not been merged into this tree yet.**
 
 ### Back-end software
 
