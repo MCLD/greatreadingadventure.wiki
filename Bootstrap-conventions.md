@@ -14,6 +14,7 @@ For info on sending an alert message to the user via code, please review the [[A
 |certificate     |completed challenge, badge awarded
 |check           |saved (challenge progress, profile changes)
 |exclamation-sign|validation summary (in `alert-danger`), code invalid, already redeemed, attempt to submit too much reading, items not found (in `alert-warning`)
+|flag            |completed adventure
 |info-sign       |info message in an `alert-info`
 |lock            |change password
 |ok              |password has been reset
