@@ -26,5 +26,5 @@ For info on sending an alert message to the user via code, please review the [[A
 |save            |save changes
 |send            |send an entered mail message
 |star            |completed challenge
-|thumbs-up       |reading activity logged, registered successfully
+|thumbs-up       |reading activity logged, registered successfully, correct guess in an Adventure
 |th-list         |return to a list (mail messages, family members)
