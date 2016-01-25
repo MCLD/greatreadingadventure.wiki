@@ -4,7 +4,7 @@ General guidelines:
 
 * Bad user entry results in an `alert-danger` with `glyphicon-remove`.
 * System unable to find something or valid input that just "didn't work" is in an `alert-warning` with a `glyphicon-exclamation-sign`.
-* A wrong guess in an adventure should be shown in an `alert-info` with a `glyphicon-question-sign`.
+* A wrong guess in an adventure should be shown in an `alert-warning` with a `glyphicon-question-sign`.
 * Informational messages are in an `alert-info` with a `glyphicon-info-sign`.
 
 For info on sending an alert message to the user via code, please review the [[ASP.NET conventions]].
