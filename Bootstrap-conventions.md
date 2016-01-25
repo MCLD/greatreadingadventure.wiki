@@ -20,6 +20,7 @@ For info on sending an alert message to the user via code, please review the [[A
 |ok              |password has been reset
 |pencil          |write a mail
 |plus-sign       |add family member
+|question-sign   |wrong guess in an Adventure
 |remove          |bad entry in form field (with `has-feedback`), delete mail, invalid form entry (in `alert-danger`)
 |save            |save changes
 |send            |send an entered mail message
