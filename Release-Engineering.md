@@ -3,19 +3,22 @@
 In order to ensure the new version is reflected throughout the code, the following files must be
 modified:
 
-1. The `ProductVersion` attribute in `/SRP/ControlRoom/SRPResources.resx`
-2. The `AssemblyVersion` and `AssemblyFileVersion` attributes in:
-    1. `/SQLHelper/Properties/AssemblyInfo.cs`
-    2. `/SRP/Properties/AssemblyInfo.cs`
-    3. `/SRP_DAL/Properties/AssemblyInfo.cs`
-    4. `/SRPUtilities/Properties/AssemblyInfo.cs`
+1. The `AssemblyVersion` and `AssemblyFileVersion` attributes in:
+  1. `GRA.Communications/Properties/AssemblyInfo.cs`
+  2. `GRA.Database/Properties/AssemblyInfo.cs`
+  3. `GRA.Logic/Properties/AssemblyInfo.cs`
+  4. `GRA.Tools/Properties/AssemblyInfo.cs`
+  5. `/SRP/Properties/AssemblyInfo.cs`
+  6. `/SRP_DAL/Properties/AssemblyInfo.cs`
+  7. `/SRPUtilities/Properties/AssemblyInfo.cs`
+  8. The last insert in the `/SRP/ControlRoom/Modules/Install/InsertInitialData*.sql` files
 
 ## Additional files
 
 The following files in the root of the SRP directory (not the root of the project!) will be deployed and should be verified:
 
-1. `LICENSE`
-2. `README.md`
+1. `README.md`
+2. `LICENSE`
 
 ## Producing the release
 
