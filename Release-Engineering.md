@@ -8,10 +8,11 @@ modified:
   2. `GRA.Database/Properties/AssemblyInfo.cs`
   3. `GRA.Logic/Properties/AssemblyInfo.cs`
   4. `GRA.Tools/Properties/AssemblyInfo.cs`
-  5. `/SRP/Properties/AssemblyInfo.cs`
-  6. `/SRP_DAL/Properties/AssemblyInfo.cs`
-  7. `/SRPUtilities/Properties/AssemblyInfo.cs`
-  8. The last insert in the `/SRP/ControlRoom/Modules/Install/InsertInitialData*.sql` files
+  5. `SRP/Properties/AssemblyInfo.cs`
+  6. `SRP_DAL/Properties/AssemblyInfo.cs`
+  7. `SRPUtilities/Properties/AssemblyInfo.cs`
+  8. The last insert in the `SRP/ControlRoom/Modules/Install/InsertInitialData*.sql` files
+2. The manual version should be updated in `docs/conf.py`
 
 ## Additional files
 
