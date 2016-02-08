@@ -42,7 +42,7 @@ User preferences belong somewhere that they can be changed inside the applicatio
 - Logging configuration (NLog, ELMAH)
 - External API access information (`ILSProxyEndpoint`, `IsbnLinkTemplate`)
 
-`Web.config` settings (especially `appSettings`) should be documented in the [appropriate section of the manual](manual.greatreadingadventure.com/en/latest/technical/configuration-details/).
+`Web.config` settings (especially `appSettings`) should be documented in the [appropriate section of the manual](http://manual.greatreadingadventure.com/en/latest/technical/configuration-details/).
 
 ## Sending messages to a patron
 
