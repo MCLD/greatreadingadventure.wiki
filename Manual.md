@@ -17,7 +17,7 @@ Anyone is welcome to contribute to the manual!
 
 #### Forking and contributing
 
-The best approach to editing the manual is to follow the [Forking Projects](https://guides.github.com/activities/forking/) guidance provided by GitHub using [GitHub Desktop](https://desktop.github.com/) on your computer to manage the project files. By making your own fork of the project you are free to edit the documentation and then submit a pull request when you are ready for your edits to make it back into the main project.
+The best approach to editing the manual is to follow the [Forking Projects](https://guides.github.com/activities/forking/) guidance provided by GitHub using [GitHub Desktop](https://desktop.github.com/) or [GitKraken](https://www.gitkraken.com/) on your computer to manage the project files. By making your own fork of the project you are free to edit the documentation and then submit a pull request when you are ready for your edits to make it back into the main project.
 
 #### Editing the files on your computer
 
